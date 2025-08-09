@@ -4,7 +4,9 @@ import com.zakdevsystem.colours.services.BluePrinter;
 import com.zakdevsystem.colours.services.ColorPrinter;
 import com.zakdevsystem.colours.services.GreenPrinter;
 import com.zakdevsystem.colours.services.RedPrinter;
+import org.springframework.stereotype.Component;
 
+@Component
 public class ColorPrinterImpl implements ColorPrinter {
 
     private RedPrinter redPrinter;
