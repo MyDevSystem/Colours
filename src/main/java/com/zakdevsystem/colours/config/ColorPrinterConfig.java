@@ -4,10 +4,7 @@ import com.zakdevsystem.colours.services.BluePrinter;
 import com.zakdevsystem.colours.services.ColorPrinter;
 import com.zakdevsystem.colours.services.GreenPrinter;
 import com.zakdevsystem.colours.services.RedPrinter;
-import com.zakdevsystem.colours.services.impl.ColorPrinterImpl;
-import com.zakdevsystem.colours.services.impl.EnglishBluePrinter;
-import com.zakdevsystem.colours.services.impl.EnglishGreenPrinter;
-import com.zakdevsystem.colours.services.impl.EnglishRedPrinter;
+import com.zakdevsystem.colours.services.impl.*;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
@@ -16,17 +13,17 @@ public class ColorPrinterConfig {
 
     @Bean
     public RedPrinter redPrinter(){
-        return new EnglishRedPrinter();
+        return new DeutschRedPrinter();
     }
 
     @Bean
     public BluePrinter bluePrinter(){
-        return new EnglishBluePrinter();
+        return new DeutschBluePrinter();
     }
 
     @Bean
     public GreenPrinter greenPrinter(){
-        return new EnglishGreenPrinter();
+        return new DeutschGreenPrinter();
     }
 
     @Bean
